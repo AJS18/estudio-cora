@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estúdio Cora · Cabelo e unhas na Tijuca</title>
+  <meta name="description" content="Salão de cabelo e unhas na Tijuca, Rio de Janeiro. Corte, escova, coloração, manicure e sobrancelha. Agende pelo site.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap topbar__in">
+      <span>Rua Conde de Bonfim, 000 · Tijuca</span>
+      <span>Ter a sáb, 9h às 19h</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="wrap header__in">
+      <a href="#" class="logo">Estúdio <em>Cora</em></a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#visite">Onde estamos</a>
+        <a href="#agendar" class="btn btn--small">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <p class="eyebrow">Cabelo · Unhas · Sobrancelha</p>
+          <h1>Um salão de bairro, <em>sem pressa</em> e sem fila.</h1>
+          <p class="lead">Atendimento com hora marcada, a dois quarteirões da Saens Peña. Você escolhe o serviço e o horário aqui no site, e a gente confirma pelo WhatsApp.</p>
+          <div class="hero__actions">
+            <a href="#agendar" class="btn">Pedir um horário</a>
+            <a href="#servicos" class="link-arrow">Ver preços</a>
+          </div>
+        </div>
+        <aside class="hero__card" aria-label="Destaques">
+          <dl>
+            <div><dt>Corte feminino</dt><dd>R$ 80</dd></div>
+            <div><dt>Escova</dt><dd>R$ 50</dd></div>
+            <div><dt>Mão e pé</dt><dd>R$ 70</dd></div>
+          </dl>
+          <p class="hero__note">Confirmamos seu horário em até 2 horas, dentro do expediente.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="servicos" class="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Serviços e preços</h2>
+          <p>Valores de referência. Coloração e química dependem do comprimento e são confirmados na avaliação.</p>
+        </div>
+        <div class="menu">
+          <div class="menu__col">
+            <h3>Cabelo</h3>
+            <ul>
+              <li><span>Corte feminino</span><i></i><b>R$ 80</b></li>
+              <li><span>Corte masculino</span><i></i><b>R$ 50</b></li>
+              <li><span>Escova</span><i></i><b>R$ 50</b></li>
+              <li><span>Hidratação</span><i></i><b>R$ 70</b></li>
+              <li><span>Coloração</span><i></i><b>a partir de R$ 150</b></li>
+              <li><span>Mechas</span><i></i><b>a partir de R$ 280</b></li>
+            </ul>
+          </div>
+          <div class="menu__col">
+            <h3>Unhas e sobrancelha</h3>
+            <ul>
+              <li><span>Manicure</span><i></i><b>R$ 35</b></li>
+              <li><span>Pedicure</span><i></i><b>R$ 40</b></li>
+              <li><span>Mão e pé</span><i></i><b>R$ 70</b></li>
+              <li><span>Esmaltação em gel</span><i></i><b>R$ 90</b></li>
+              <li><span>Design de sobrancelha</span><i></i><b>R$ 45</b></li>
+              <li><span>Design com henna</span><i></i><b>R$ 60</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="steps">
+      <div class="wrap">
+        <h2>Como funciona o agendamento</h2>
+        <ol class="steps__list">
+          <li>
+            <span class="steps__n">1</span>
+            <h3>Você preenche o pedido</h3>
+            <p>Serviço, dia e período que prefere. Leva menos de um minuto.</p>
+          </li>
+          <li>
+            <span class="steps__n">2</span>
+            <h3>A gente confere a agenda</h3>
+            <p>Seu pedido chega na hora para a equipe, que vê o melhor horário disponível.</p>
+          </li>
+          <li>
+            <span class="steps__n">3</span>
+            <h3>Confirmamos pelo WhatsApp</h3>
+            <p>Você recebe a confirmação com dia, hora e o nome de quem vai te atender.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="agendar" class="booking">
+      <div class="wrap booking__in">
+        <div class="booking__intro">
+          <h2>Pedir um horário</h2>
+          <p>Preencha os campos abaixo. Se preferir, chame direto no WhatsApp.</p>
+          <ul class="booking__facts">
+            <li><strong>Atrasos:</strong> toleramos até 15 minutos.</li>
+            <li><strong>Cancelamento:</strong> avise com 24 horas de antecedência.</li>
+            <li><strong>Pagamento:</strong> Pix, débito ou crédito em até 3x acima de R$ 150.</li>
+          </ul>
+        </div>
+
+        <form id="booking-form" class="form" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" required maxlength="80">
+          </div>
+          <div class="field">
+            <label for="whatsapp">WhatsApp</label>
+            <input id="whatsapp" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel" placeholder="(21) 90000-0000" required>
+          </div>
+          <div class="field">
+            <label for="servico">Serviço</label>
+            <select id="servico" name="servico" required>
+              <option value="">Escolha um serviço</option>
+              <option>Corte feminino</option>
+              <option>Corte masculino</option>
+              <option>Escova</option>
+              <option>Hidratação</option>
+              <option>Coloração (avaliação)</option>
+              <option>Mechas (avaliação)</option>
+              <option>Manicure</option>
+              <option>Pedicure</option>
+              <option>Mão e pé</option>
+              <option>Esmaltação em gel</option>
+              <option>Design de sobrancelha</option>
+              <option>Design com henna</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="data">Dia preferido</label>
+              <input id="data" name="data" type="date" required>
+            </div>
+            <fieldset class="field">
+              <legend>Período</legend>
+              <div class="chips">
+                <label><input type="radio" name="periodo" value="Manhã" required><span>Manhã</span></label>
+                <label><input type="radio" name="periodo" value="Tarde"><span>Tarde</span></label>
+                <label><input type="radio" name="periodo" value="Fim do dia"><span>Fim do dia</span></label>
+              </div>
+            </fieldset>
+          </div>
+          <div class="field">
+            <label for="obs">Observações <span class="opt">(opcional)</span></label>
+            <textarea id="obs" name="obs" rows="3" maxlength="500" placeholder="Ex.: cabelo na altura dos ombros, prefiro depois das 17h"></textarea>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="empresa">Deixe em branco</label>
+            <input id="empresa" name="empresa" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consentimento" required>
+            <span>Autorizo o Estúdio Cora a usar meu nome e WhatsApp só para responder este pedido.</span>
+          </label>
+          <button type="submit" class="btn btn--full">Enviar pedido</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="visite" class="visit">
+      <div class="wrap visit__in">
+        <div>
+          <h2>Onde estamos</h2>
+          <p class="visit__addr">Rua Conde de Bonfim, 000, sala 2<br>Tijuca, Rio de Janeiro</p>
+          <p>A 3 minutos a pé do metrô Saens Peña. Estacionamento rotativo na rua ao lado.</p>
+        </div>
+        <table class="hours">
+          <caption>Horário</caption>
+          <tr><th>Terça a sexta</th><td>9h às 19h</td></tr>
+          <tr><th>Sábado</th><td>9h às 17h</td></tr>
+          <tr><th>Domingo e segunda</th><td>Fechado</td></tr>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <span class="logo logo--small">Estúdio <em>Cora</em></span>
+      <p>Projeto demonstrativo de portfólio. O Estúdio Cora é um negócio fictício; endereço e preços são exemplos.</p>
+    </div>
+  </footer>
+
+  <a class="wa" href="#agendar" aria-label="Falar no WhatsApp">WhatsApp</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
