@@ -2,7 +2,7 @@
  * Estúdio Cora: recebe os pedidos de agendamento do site,
  * grava na planilha e avisa a equipe por e-mail.
  *
- * Implantação: veja LEIA-ME.md, na raiz do projeto.
+ * Implantação: veja README.md, na raiz do projeto.
  */
 
 // ===== Configuração =====
@@ -11,6 +11,7 @@ const CONFIG = {
   EMAIL_EQUIPE: 'seu-email@gmail.com',   // troque pelo e-mail que recebe os avisos
   NOME_NEGOCIO: 'Estúdio Cora',
   FUSO: 'America/Sao_Paulo',
+  PLANILHA_ID: '', // vazio = planilha a que o script está vinculado
 };
 
 const CABECALHO = ['Recebido em', 'Nome', 'WhatsApp', 'Serviço', 'Dia preferido', 'Período', 'Observações', 'Status'];
@@ -87,8 +88,12 @@ function formatarData_(iso) {
   return p[2] + '/' + p[1] + '/' + p[0];
 }
 
+function planilha_() {
+  return CONFIG.PLANILHA_ID ? SpreadsheetApp.openById(CONFIG.PLANILHA_ID) : SpreadsheetApp.getActiveSpreadsheet();
+}
+
 function obterAba_() {
-  const planilha = SpreadsheetApp.getActiveSpreadsheet();
+  const planilha = planilha_();
   return planilha.getSheetByName(CONFIG.ABA) || planilha.insertSheet(CONFIG.ABA);
 }
 
@@ -104,7 +109,7 @@ function avisarEquipe_(l) {
     'Observações: ' + (l[6] || '-'),
     '',
     'Confirme o horário com a cliente e atualize o status na planilha:',
-    SpreadsheetApp.getActiveSpreadsheet().getUrl(),
+    planilha_().getUrl(),
   ].join('\n');
   MailApp.sendEmail({
     to: CONFIG.EMAIL_EQUIPE,

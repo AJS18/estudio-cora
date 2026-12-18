@@ -1,6 +1,6 @@
 // URL do Web App do Google Apps Script (veja apps-script/Codigo.gs).
 // Enquanto estiver vazia, o formulário funciona em modo de demonstração.
-const ENDPOINT = "";
+const ENDPOINT = "https://script.google.com/macros/s/AKfycbw4nY1izoN0YdZUnlRs3gxUsqD4xC6QyAfc7gA2lyUtTxguz_BFujrPcs87Gja0zhhs/exec";
 
 const form = document.getElementById("booking-form");
 const statusEl = form.querySelector(".form__status");
